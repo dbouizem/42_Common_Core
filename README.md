@@ -340,6 +340,7 @@
 | [**Rank 02**](https://github.com/dbouizem/Rank_02) | Algorithms, data structures, memory management, and C fundamentals. | ![Exercises](https://img.shields.io/badge/Exercises-55-blue?style=for-the-badge) |
 | [**Rank 03**](https://github.com/dbouizem/Rank_03) | Advanced algorithms, parsing, pointers, and system programming exercises. | ![Exercises](https://img.shields.io/badge/Exercises-08-green?style=for-the-badge) |
 | [**Rank 04**](https://github.com/dbouizem/Rank_04) | UNIX process management, pipes, command execution, and shell fundamentals. | ![Exercises](https://img.shields.io/badge/Exercises-01-orange?style=for-the-badge) |
+| [**Rank 05**](https://github.com/dbouizem/Rank_05) | C++ operator overloading, big integers, and polymorphism, plus Game of Life and largest-square search in C. | ![Exercises](https://img.shields.io/badge/Exercises-05-purple?style=for-the-badge) |
 
 </div>
 
