@@ -281,6 +281,46 @@
 	<td><img src="https://img.shields.io/badge/Polymorphism-6f42c1?style=flat-square"/></td>
 	<td>OOP</td>
   </tr>
+  <tr>
+	<td><a href="https://github.com/dbouizem/CPP-Modules/tree/main/Module05"><b>CPP Module 05</b></a><br>Exceptions, grade checks, abstract forms, and object creation through a factory.</td>
+	<td align="center">—</td>
+	<td align="center">—</td>
+	<td><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/></td>
+	<td><img src="https://img.shields.io/badge/Exceptions-6f42c1?style=flat-square"/></td>
+	<td>OOP</td>
+  </tr>
+  <tr>
+	<td><a href="https://github.com/dbouizem/CPP-Modules/tree/main/Module06"><b>CPP Module 06</b></a><br>Scalar conversions, pointer serialization, and runtime type identification with dynamic_cast.</td>
+	<td align="center">—</td>
+	<td align="center">—</td>
+	<td><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/></td>
+	<td><img src="https://img.shields.io/badge/Casts-6f42c1?style=flat-square"/></td>
+	<td>Type conversion</td>
+  </tr>
+  <tr>
+	<td><a href="https://github.com/dbouizem/CPP-Modules/tree/main/Module07"><b>CPP Module 07</b></a><br>Function and class templates, generic array traversal, and deep copies with bounds checking.</td>
+	<td align="center">—</td>
+	<td align="center">—</td>
+	<td><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/></td>
+	<td><img src="https://img.shields.io/badge/Templates-6f42c1?style=flat-square"/></td>
+	<td>Generic programming</td>
+  </tr>
+  <tr>
+	<td><a href="https://github.com/dbouizem/CPP-Modules/tree/main/Module08"><b>CPP Module 08</b></a><br>STL containers, iterators, range algorithms, and an iterable stack.</td>
+	<td align="center">—</td>
+	<td align="center">—</td>
+	<td><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/></td>
+	<td><img src="https://img.shields.io/badge/Iterators-6f42c1?style=flat-square"/></td>
+	<td>STL</td>
+  </tr>
+  <tr>
+	<td><a href="https://github.com/dbouizem/CPP-Modules/tree/main/Module09"><b>CPP Module 09</b></a><br>Bitcoin Exchange, reverse Polish notation, and Ford-Johnson sorting with vector and deque.</td>
+	<td align="center">—</td>
+	<td align="center">—</td>
+	<td><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/></td>
+	<td><img src="https://img.shields.io/badge/Algorithms-6f42c1?style=flat-square"/></td>
+	<td>STL</td>
+  </tr>
 </table>
 
 </div>
